@@ -1,0 +1,6 @@
+{
+  "name": "لومی | LUMI - فروشگاه آنلاین محصولات پوستی و مراقبت از زیبایی",
+  "description": "برند مینیمال و تخصصی مراقبت از پوست لومی (LUMI). خرید آنلاین محصولات مراقبت پوستی، سرم‌ها، مرطوب‌کننده‌ها و شوینده‌های ملایم سازگار با پوست ایرانی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
