@@ -1,3 +1,5 @@
+import asset1 from '../assets/images/hero_skincare_minimal_1791047462315.jpg';
+import asset2 from '../assets/images/editorial_skincare_texture_1791047499192.jpg';
 import React from 'react';
 import { useNavigation } from '../context/NavigationContext';
 import { categories } from '../data/categories';
@@ -17,8 +19,8 @@ import { FAQAccordion } from '../components/Common/FAQAccordion';
 import { Newsletter } from '../components/Common/Newsletter';
 import { ArrowLeft, Sparkles, BookOpen, Clock, Check } from 'lucide-react';
 
-const HERO_IMAGE = '/src/assets/images/hero_skincare_minimal_1791047462315.jpg';
-const TEXTURE_IMAGE = '/src/assets/images/editorial_skincare_texture_1791047499192.jpg';
+const HERO_IMAGE = asset1;
+const TEXTURE_IMAGE = asset2;
 
 export const HomePage: React.FC = () => {
   const { navigate } = useNavigation();

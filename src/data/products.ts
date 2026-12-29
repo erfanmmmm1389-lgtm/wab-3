@@ -1,9 +1,13 @@
+import asset1 from '../assets/images/product_serum_amber_1791047476810.jpg';
+import asset2 from '../assets/images/product_cream_jar_1791047487318.jpg';
+import asset3 from '../assets/images/editorial_skincare_texture_1791047499192.jpg';
+import asset4 from '../assets/images/hero_skincare_minimal_1791047462315.jpg';
 import { Product } from '../types';
 
-const SERUM_IMG = '/src/assets/images/product_serum_amber_1791047476810.jpg';
-const CREAM_IMG = '/src/assets/images/product_cream_jar_1791047487318.jpg';
-const TEXTURE_IMG = '/src/assets/images/editorial_skincare_texture_1791047499192.jpg';
-const HERO_IMG = '/src/assets/images/hero_skincare_minimal_1791047462315.jpg';
+const SERUM_IMG = asset1;
+const CREAM_IMG = asset2;
+const TEXTURE_IMG = asset3;
+const HERO_IMG = asset4;
 
 export const products: Product[] = [
   {
